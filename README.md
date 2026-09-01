@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Hi, I'm Neha T M
 
-<!--
-**nehamanjunath2006-bit/nehamanjunath2006-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🧠 3rd Year Engineering Student | Learning • Building • Growing
 
-Here are some ideas to get you started:
+> **My goal is simple:** Learn the fundamentals, build things I understand, and keep improving every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 MY LEARNING NETWORK
+
+```text
+              ┌──────────────────────┐
+              │       NEHA T M        │
+              │       3rd YEAR 🎓     │
+              └──────────┬───────────┘
+                         │
+                         ▼
+              ┌──────────────────────┐
+              │    🧩 DSA            │
+              │      ACTIVE          │
+              └──────────┬───────────┘
+                         │
+                         ▼
+              ┌──────────────────────┐
+              │    💻 DEVELOPMENT    │
+              │      NEXT            │
+              └──────────┬───────────┘
+                         │
+                         ▼
+              ┌──────────────────────┐
+              │    🤖 AI / ML        │
+              │      AHEAD           │
+              └──────────┬───────────┘
+                         │
+                         ▼
+              ┌──────────────────────┐
+              │    🧠 LLM            │
+              │      UPCOMING        │
+              └──────────┬───────────┘
+                         │
+                         ▼
+              ┌──────────────────────┐
+              │    🚀 PROJECTS       │
+              │      TO BUILD        │
+              └──────────────────────┘<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/862600db-1c87-439c-a28c-980a6f4fc232" />
